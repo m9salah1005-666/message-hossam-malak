@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <meta name="description" content="The Love Letter — تجربة رومانسية من 4U Celebrations">
+  <meta name="google" content="notranslate">
+  <title>Hossam♡Malak</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="paper-particles" id="paperParticles"></div>
+  <div class="rose-particles" id="roseParticles"></div>
+
+
+
+  <main>
+    <section class="intro" id="intro">
+      <div class="intro-frame"></div>
+
+      <div class="intro-content">
+        <p class="intro-kicker" data-i18n="introKicker">A LETTER FROM THE HEART</p>
+        <div class="intro-ornament" aria-hidden="true">♡</div>
+        <p class="intro-small" data-i18n="introSmall">THERE IS SOMETHING FOR YOU</p>
+
+        <h1 class="intro-title" data-i18n="introTitle">بمناسبه اننا بقالنا مع بعض خمس سنين</h1>
+
+        <p class="intro-description" data-i18n="introDescription">
+كل يوم وانتي ف حياتي احلي من اللي قبله...
+        </p>
+
+        <button class="primary-button" id="beginBtn">
+          <span data-i18n="beginButton">افتح الهدية</span>
+          <span class="button-arrow">♡</span>
+        </button>
+
+
+        <p class="intro-footnote" data-i18n="introFootnote">
+          TAKE YOUR TIME · READ EVERY WORD
+        </p>
+      </div>
+    </section>
+
+    <section class="letter-experience" id="letterExperience" hidden>
+      <div class="section-heading">
+        <p class="section-kicker" data-i18n="sectionKicker">A LITTLE PIECE OF MY HEART</p>
+        <h2 data-i18n="sectionTitle">حبه صغننين من اللي جوايا ليكي</h2>
+        <p class="section-description" data-i18n="sectionDescription">
+          كل ضغطة هتفتحلك سطر من اللي جوا قلبي
+        </p>
+      </div>
+
+      <div class="letter-scene">
+        <div class="scene-glow"></div>
+
+        <div class="envelope-wrap" id="envelopeWrap">
+          <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper" id="letterPaper">
+              <div class="paper-inner">
+                <p class="letter-date" data-i18n="letterDate">A LETTER JUST FOR YOU</p>
+                <div class="paper-divider"><span>♡</span></div>
+
+                <p class="letter-greeting" data-i18n="letterGreeting">
+نورتي يا احلي حاجه حصلتلي في حياتي دوسي علي الزرار اللي تحت عشان تقراي السطر ال بعده
+                </p>
+
+                <div class="letter-lines" id="letterLines" aria-live="polite">
+                  <p class="letter-line" data-i18n="line1">مش عارف أبدأ منين،</p>
+                  <p class="letter-line" data-i18n="line2">بس عارف إن وجودك في حياتي غيّر حاجات كتير جوايا.</p>
+                  <p class="letter-line" data-i18n="line3">بقيت ألاقي في أبسط التفاصيل سبب يخليني أبتسم،</p>
+                  <p class="letter-line" data-i18n="line4">وبقيت أحب الأيام أكتر لمجرد إنك جزء منها.</p>
+                  <p class="letter-line" data-i18n="line5">بحب ضحكتك، وطريقتك، وحتى الحاجات الصغيرة اللي يمكن إنت مش واخد بالك منها.</p>
+                  <p class="letter-line" data-i18n="line6">بحب إنك بقيت شخص أقدر أحكيله عن يومي وعن كل اللي جوايا.</p>
+                  <p class="letter-line" data-i18n="line7">ولو الدنيا بقت صعبة في يوم، أتمنى نفضل نختار بعض ونحاول سوا.</p>
+                  <p class="letter-line" data-i18n="line8">مش بوعدك إن كل يوم هيكون مثالي، بس بوعدك إن مشاعري هتفضل حقيقية.</p>
+                  <p class="letter-line" data-i18n="line9">شكرًا إنك إنت، وشكرًا على كل لحظة حلوة جمعتنا.</p>
+                </div>
+
+                <p class="letter-signoff" data-i18n="letterSignoff">بكل الحب،</p>
+                <p class="letter-signature" data-i18n="letterSignature">Your Person ♡</p>
+              </div>
+            </div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-pocket"></div>
+
+            <button class="wax-seal" id="waxSeal" aria-label="افتح الظرف">
+              <span>♡</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="envelope-hint" id="envelopeHint" data-i18n="envelopeHint">
+          اضغط على ختم القلب عشان تفتح الجواب
+        </p>
+
+        <div class="letter-progress">
+          <div class="letter-progress-top">
+            <span data-i18n="progressLabel">كلمات من قلبي</span>
+            <span id="lineCounter">0 / 9</span>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+
+
+
+        <p class="tap-hint" id="tapHint" hidden data-i18n="tapHint">
+          خد وقتك .. مفيش حاجة مستعجلة
+        </p>
+      </div>
+    </section>
+
+    <section class="memories-section" id="memoriesSection" hidden>
+      <div class="section-heading">
+        <p class="section-kicker" data-i18n="memoriesKicker">OUR LITTLE WORLD</p>
+        <h2 data-i18n="memoriesTitle">اكتر حاجه عيوني بتحب تشوفها</h2>
+        <p class="section-description" data-i18n="memoriesDescription">
+عيوني بتحبك قبل قلبي...
+        </p>
+      </div>
+
+      <div class="memory-grid">
+        <figure class="memory-card memory-card-large">
+          <img src="https://i.postimg.cc/x15Scf23/photo1.jpg" alt="Couple holding hands" loading="lazy">
+          <figcaption data-i18n="memoryCaption1"></figcaption>
+        </figure>
+
+        <figure class="memory-card">
+          <img src="https://i.postimg.cc/BvvfFrSk/photo2.jpg" alt="Romantic roses" loading="lazy">
+          <figcaption data-i18n="memoryCaption2"></figcaption>
+        </figure>
+
+        <figure class="memory-card">
+          <img src="https://i.postimg.cc/MGGJBC6g/photo3.jpg" alt="Romantic couple" loading="lazy">
+          <figcaption data-i18n="memoryCaption3"></figcaption>
+        </figure>
+      </div>
+
+      <p class="photo-note" data-i18n="photoNote">
+انزلي تحت شويه..
+      </p>
+    </section>
+
+    <section class="final-section" id="finalSection" hidden>
+      <div class="final-card">
+        <div class="final-decoration decoration-one">♡</div>
+        <div class="final-decoration decoration-two">✿</div>
+
+        <p class="final-kicker" data-i18n="finalKicker">IF I HAD TO CHOOSE AGAIN</p>
+        <div class="final-heart">♥</div>
+
+        <h2 data-i18n="finalTitle">ولو رجع بيا الزمن، هختارك تاني</h2>
+
+        <p class="final-message" data-i18n="finalMessage">
+          من وسط كل الطرق وكل الاحتمالات، قلبي هيفضل يعرف طريقه ليك. مش عشان الحكاية، لكن عشان إنت الشخص اللي نفسي أكمل معاه الحكاية.
+        </p>
+
+        <p class="final-signature" data-i18n="finalSignature">إنت اختياري كل مرة ♡</p>
+        <div class="final-divider"><span>♡</span></div>
+
+        <p class="final-bottom" data-i18n="finalBottom">SOME WORDS ARE FOREVER</p>
+
+        <button class="outline-button" id="readAgainBtn">
+          <span data-i18n="readAgain">اقرأ الجواب من الأول</span>
+          <span>↻</span>
+        </button>
+      </div>
+    </section>
+  </main>
+        <button class="primary-button next-line-button" id="nextLineBtn" hidden>
+          <span data-i18n="nextButton">اقرأ السطر اللي بعده</span>
+          <span class="button-arrow">♡</span>
+        </button>
+
+
+  <audio id="loveMusic" src="love.mp3" loop preload="none"></audio>
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
